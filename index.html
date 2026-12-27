@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Paul's Plumbing | Plumbing in Lakeland, FL</title>
+<meta name="description" content="Paul's Plumbing is a Lakeland, FL plumbing company at 120 Frank Lloyd Wright Way. Call (863) 683-7828 for residential and commercial plumbing repairs, drain and sewer cleaning, and water heater repair.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M32 12s14 15 14 25a14 14 0 0 1-28 0c0-10 14-25 14-25z' fill='%23f59e0b'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#0f172a; --navy-2:#102a43; --navy-3:#1b3a5b;
+    --copper:#c26d1f; --amber:#d97706; --amber-light:#f59e0b;
+    --white:#ffffff; --slate-50:#f8fafc; --slate-100:#f1f5f9; --slate-200:#e2e8f0;
+    --slate-500:#64748b; --slate-600:#475569; --slate-700:#334155;
+    --radius:16px; --shadow:0 10px 30px rgba(15,23,42,.08); --shadow-lg:0 20px 50px rgba(15,23,42,.18);
+    --header-h:68px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--slate-700);background:var(--white);line-height:1.6;font-size:16px}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{color:var(--navy);line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  .container{width:min(1140px,100% - 40px);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--navy);padding:10px 14px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+  :focus-visible{outline:3px solid var(--amber-light);outline-offset:3px}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.97);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .header-inner{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
+  .brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--amber),var(--copper));display:grid;place-items:center;flex:none}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand-name{font-weight:800;font-size:1.05rem;white-space:nowrap}
+  .brand-sub{font-size:.74rem;color:#cbd5e1;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+  .nav{display:none;gap:26px}
+  .nav a{color:#e2e8f0;text-decoration:none;font-weight:600;font-size:.95rem}
+  .nav a:hover{color:var(--amber-light)}
+  .header-call{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px rgba(217,119,6,.35);transition:background .15s}
+  .header-call:hover{background:var(--copper)}
+  .header-call .call-label{display:none}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .12s,background .15s,border-color .15s;font-family:inherit;line-height:1.2}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--amber);color:#fff;box-shadow:0 10px 24px rgba(217,119,6,.35)}
+  .btn-primary:hover{background:var(--copper)}
+  .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-3)}
+  .btn-block{width:100%}
+
+  /* Hero */
+  .hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,rgba(217,119,6,.28),transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 60%,#0b1f33 100%);color:#e2e8f0;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+  .hero-grid{position:relative;z-index:1;display:grid;gap:40px;padding:56px 0 64px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-light);margin-bottom:18px}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--amber-light)}
+  .hero h1{color:#fff;font-size:clamp(2.1rem,5.2vw,3.6rem);font-weight:800;margin-bottom:.5em}
+  .hero h1 span{color:var(--amber-light)}
+  .hero-lead{font-size:clamp(1.05rem,1.6vw,1.22rem);color:#cbd5e1;max-width:36em;margin-bottom:28px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+  .hero-points{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+  .hero-points li{display:inline-flex;align-items:center;gap:8px;color:#e2e8f0;font-weight:600;font-size:.95rem}
+  .hero-points svg{color:var(--amber-light);flex:none}
+  .hero-card{background:#fff;color:var(--slate-700);border-radius:20px;padding:28px;box-shadow:var(--shadow-lg);align-self:center}
+  .hero-card h2{font-size:1.25rem;margin-bottom:6px}
+  .hero-card .card-sub{color:var(--slate-500);font-size:.95rem;margin-bottom:18px}
+  .hero-phone{display:flex;align-items:center;gap:14px;background:var(--slate-50);border:1px solid var(--slate-200);border-radius:14px;padding:14px 16px;text-decoration:none;margin-bottom:18px}
+  .hero-phone .icon{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--amber-light);display:grid;place-items:center;flex:none}
+  .hero-phone small{display:block;color:var(--slate-500);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+  .hero-phone strong{display:block;color:var(--navy);font-size:1.45rem;line-height:1.2}
+  .check-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .check-list li{display:flex;gap:10px;align-items:flex-start;color:var(--slate-700)}
+  .check-list svg{flex:none;margin-top:4px;color:var(--copper)}
+
+  /* Sections */
+  section{padding:72px 0}
+  .section-head{max-width:700px;margin-bottom:40px}
+  .kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);margin-bottom:10px}
+  .section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800}
+  .section-head p{color:var(--slate-600);font-size:1.05rem}
+  .services{background:var(--slate-50)}
+  .service-grid{display:grid;gap:20px}
+  .service-card{background:#fff;border:1px solid var(--slate-200);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+  .service-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .service-icon{width:52px;height:52px;border-radius:14px;background:#fff7ed;color:var(--copper);display:grid;place-items:center;margin-bottom:18px;border:1px solid #fed7aa}
+  .service-card h3{font-size:1.2rem;margin-bottom:8px}
+  .service-card p{margin:0;color:var(--slate-600)}
+  .services-note{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--navy);color:#e2e8f0;border-radius:var(--radius);padding:22px 26px}
+  .services-note p{margin:0;font-size:1.05rem}
+  .services-note strong{color:#fff}
+
+  /* About */
+  .why-grid{display:grid;gap:36px}
+  .why-list{display:grid;gap:18px}
+  .why-item{display:flex;gap:16px;align-items:flex-start}
+  .why-item .num{flex:none;width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--amber-light);display:grid;place-items:center}
+  .why-item h3{font-size:1.1rem;margin-bottom:4px}
+  .why-item p{margin:0;color:var(--slate-600)}
+  .info-card{align-self:start;background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#e2e8f0;border-radius:20px;padding:32px;box-shadow:var(--shadow-lg)}
+  .info-card h3{color:#fff;font-size:1.35rem}
+  .info-card p{color:#cbd5e1}
+  .info-card dl{margin:0 0 20px;display:grid;gap:14px}
+  .info-card dt{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-light)}
+  .info-card dd{margin:2px 0 0;color:#fff;font-weight:600}
+  .info-card .btn{margin-top:4px}
+
+  /* Area */
+  .area{background:var(--slate-100)}
+  .area-grid{display:grid;gap:36px;align-items:center}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
+  .chips li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--slate-200);border-radius:999px;padding:10px 16px;font-weight:600;color:var(--navy);box-shadow:0 2px 6px rgba(15,23,42,.04)}
+  .chips li.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .chips svg{color:var(--copper)}
+  .chips li.primary svg{color:var(--amber-light)}
+  .area-note{margin-top:20px;color:var(--slate-600);font-size:.95rem}
+
+  /* Quote */
+  .quote{background:var(--white)}
+  .quote-grid{display:grid;gap:32px}
+  .contact-panel{background:var(--slate-50);border:1px solid var(--slate-200);border-radius:20px;padding:28px}
+  .contact-panel h3{font-size:1.25rem}
+  .contact-row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--slate-200)}
+  .contact-row .icon{flex:none;width:40px;height:40px;border-radius:10px;background:#fff7ed;color:var(--copper);display:grid;place-items:center;border:1px solid #fed7aa}
+  .contact-row small{display:block;color:var(--slate-500);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+  .contact-row a,.contact-row span.val{color:var(--navy);font-weight:700;text-decoration:none;font-size:1.05rem}
+  .contact-row a:hover{text-decoration:underline}
+  .form-card{background:#fff;border:1px solid var(--slate-200);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+  .form-card h3{font-size:1.3rem;margin-bottom:4px}
+  .form-card .form-sub{color:var(--slate-500);margin-bottom:20px}
+  .field-row{display:grid;gap:16px}
+  .field{margin-bottom:16px}
+  label{display:block;font-weight:600;color:var(--navy);margin-bottom:6px;font-size:.95rem}
+  label .opt{color:var(--slate-500);font-weight:400}
+  input,select,textarea{width:100%;font:inherit;color:var(--navy);background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px 14px;transition:border-color .15s,box-shadow .15s}
+  textarea{min-height:120px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 4px rgba(217,119,6,.18)}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#dc2626;box-shadow:0 0 0 4px rgba(220,38,38,.12)}
+  .error{display:none;color:#b91c1c;font-size:.86rem;margin-top:6px;font-weight:600}
+  .field.invalid .error{display:block}
+  .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+  .form-foot{font-size:.85rem;color:var(--slate-500);margin:14px 0 0}
+  .confirm{display:none;background:#f0fdf4;border:1px solid #86efac;border-radius:14px;padding:22px;color:#14532d}
+  .confirm.show{display:block}
+  .confirm h4{margin:0 0 8px;font-size:1.15rem;color:#14532d}
+  .confirm p{margin:0 0 14px}
+  .confirm .btn{margin-right:8px;margin-top:4px}
+  .btn-ghost{background:#fff;color:var(--navy);border-color:#cbd5e1}
+  form.sent{display:none}
+
+  /* Footer */
+  .site-footer{background:var(--navy);color:#cbd5e1;padding:56px 0 0}
+  .footer-grid{display:grid;gap:32px;padding-bottom:36px}
+  .site-footer h3{color:#fff;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+  .site-footer .brand{margin-bottom:14px}
+  .site-footer a{color:#e2e8f0;text-decoration:none}
+  .site-footer a:hover{color:var(--amber-light)}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:18px 0 22px;font-size:.88rem;color:#94a3b8;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  .preview-note{color:#94a3b8}
+
+  /* Mobile call bar */
+  .call-bar{display:none}
+
+  @media (min-width:640px){
+    .service-grid{grid-template-columns:repeat(2,1fr)}
+    .field-row{grid-template-columns:1fr 1fr}
+    .header-call .call-label{display:inline}
+  }
+  @media (min-width:900px){
+    .nav{display:flex}
+    .hero-grid{grid-template-columns:1.25fr .85fr;align-items:center;padding:84px 0 92px;gap:56px}
+    .service-grid{grid-template-columns:repeat(3,1fr)}
+    .why-grid{grid-template-columns:1.2fr .8fr;gap:56px}
+    .area-grid{grid-template-columns:1fr 1fr;gap:56px}
+    .quote-grid{grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  }
+  @media (max-width:420px){
+    .header-inner{gap:8px}
+    .brand-name{font-size:.8rem}
+    .brand-sub{font-size:.62rem}
+    .brand{gap:8px}
+    .header-call{padding:8px 10px;font-size:.82rem;gap:5px}
+    .header-call svg{width:15px;height:15px;flex:none}
+  }
+  @media (max-width:639px){
+    .container{width:min(1140px,100% - 32px)}
+    .brand-mark{width:36px;height:36px}
+    .header-call{padding:10px 12px}
+    section{padding:56px 0}
+    .hero-grid{padding:40px 0 48px}
+    .hero-ctas .btn{width:100%}
+    .hero-card,.form-card,.contact-panel,.info-card{padding:22px}
+    .services-note .btn{width:100%}
+    .site-footer{padding-bottom:84px}
+    .call-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);border-top:1px solid var(--slate-200);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(15,23,42,.08)}
+    .call-bar .btn{padding:12px 10px;font-size:.95rem}
+    .call-bar .btn-outline{color:var(--navy);border-color:var(--navy)}
+  }
+
+  @media (max-width:380px){
+    .header-inner{gap:6px}
+    .brand{gap:6px}
+    .brand-mark{width:30px;height:30px;border-radius:9px}
+    .brand-name{font-size:.72rem}
+    .brand-sub{display:none}
+    .header-call{padding:8px 8px;font-size:.74rem;gap:4px}
+    .header-call svg{width:14px;height:14px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Paul's Plumbing",
+  "description": "Plumbing company at 120 Frank Lloyd Wright Way, Lakeland, FL 33803. Also listed as Paul's Plumbing Company and Paul's Plumbing Co.",
+  "telephone": "+1-863-683-7828",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "120 Frank Lloyd Wright Way",
+    "addressLocality": "Lakeland",
+    "addressRegion": "FL",
+    "postalCode": "33803",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Lakeland, FL" },
+    { "@type": "AdministrativeArea", "name": "Polk County, FL" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Paul's Plumbing home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6.5 7 6.5 11.6a6.5 6.5 0 0 1-13 0C5.5 9.7 12 2.7 12 2.7z"/></svg></span>
+      <span class="brand-text"><span class="brand-name">Paul's Plumbing</span><span class="brand-sub">Lakeland, FL &middot; Plumbing</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#area">Service Area</a>
+      <a href="#quote">Request a Quote</a>
+    </nav>
+    <a class="header-call" href="tel:+18636837828" aria-label="Call Paul's Plumbing at (863) 683-7828">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="call-label">Call </span>(863) 683-7828
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Plumbing &middot; Lakeland, FL</span>
+        <h1 id="hero-title">Plumbing in <span>Lakeland &amp; Polk County</span></h1>
+        <p class="hero-lead">Paul's Plumbing is a Lakeland plumbing company at 120 Frank Lloyd Wright Way. Call (863) 683-7828 for residential and commercial plumbing repairs, drain and sewer cleaning, and water heater repair.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+18636837828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call (863) 683-7828</a>
+          <a class="btn btn-outline" href="#quote">Request a Quote</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Lakeland &amp; Polk County</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mon–Fri 8:00 AM – 5:00 PM</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Residential &amp; commercial repairs</li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="Contact Paul's Plumbing">
+        <h2>Need a plumber?</h2>
+        <p class="card-sub">Call directly or send a quick quote request.</p>
+        <a class="hero-phone" href="tel:+18636837828">
+          <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span><small>Call or tap to dial</small><strong>(863) 683-7828</strong></span>
+        </a>
+        <ul class="check-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Residential &amp; commercial plumbing repairs</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Drain &amp; sewer cleaning</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Water heater repair</span></li>
+        </ul>
+        <a class="btn btn-navy btn-block" href="#quote" style="margin-top:20px">Get a Quote</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Plumbing Services</span>
+        <h2 id="services-title">Plumbing services in Lakeland and Polk County</h2>
+        <p>Residential and commercial plumbing repairs, drain and sewer cleaning, water heater repair, and plumbing inspections and maintenance.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v4H4z"/><path d="M8 8v5a4 4 0 0 0 8 0V8"/><path d="M12 17v4"/></svg></div>
+          <h3>Residential Plumbing Repairs</h3>
+          <p>Residential plumbing repairs for homes in Lakeland.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M9 7h6M12 12v4"/></svg></div>
+          <h3>Commercial Plumbing Repairs</h3>
+          <p>Commercial plumbing repairs for businesses in Lakeland.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h6v8H3zM15 8h6v8h-6z"/><path d="M9 12h6"/></svg></div>
+          <h3>Drain &amp; Sewer Cleaning</h3>
+          <p>Drain and sewer cleaning for Lakeland plumbing customers.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h5v7H6z"/><path d="M5 10h14a6 6 0 0 1-6 7H9l-1 4h7"/><path d="M13 13.5h2"/></svg></div>
+          <h3>Water Heater Repair</h3>
+          <p>Water heater repair for Lakeland homes and businesses.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14"/><path d="M12 21v-6"/><path d="M6 15h12"/><path d="M8 15V9a4 4 0 0 1 8 0"/><path d="M16 11v2"/></svg></div>
+          <h3>Inspections &amp; Maintenance</h3>
+          <p>Plumbing inspections and maintenance.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"/><path d="M15 9h4a1 1 0 0 1 1 1v11"/><path d="M8 8h3M8 12h3M8 16h3M2 21h20"/></svg></div>
+          <h3>Estimates</h3>
+          <p>Call to ask about an estimate for residential, commercial, or industrial plumbing work.</p>
+        </article>
+      </div>
+      <div class="services-note">
+        <p><strong>Not sure what's causing the problem?</strong> Call and describe what's going on, or send a quote request.</p>
+        <a class="btn btn-primary" href="tel:+18636837828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (863) 683-7828</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container why-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:28px">
+          <span class="kicker">About</span>
+          <h2 id="about-title">A Lakeland plumbing company</h2>
+          <p>Paul's Plumbing is listed at 120 Frank Lloyd Wright Way in Lakeland, Florida. Public listings also use the names Paul's Plumbing Company and Paul's Plumbing Co.</p>
+        </div>
+        <div class="why-list">
+          <div class="why-item">
+            <span class="num" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></span>
+            <div><h3>Based in Lakeland</h3><p>Public listings place Paul's Plumbing at 120 Frank Lloyd Wright Way, Lakeland, FL 33803.</p></div>
+          </div>
+          <div class="why-item">
+            <span class="num" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"/><path d="M15 9h4a1 1 0 0 1 1 1v11"/><path d="M8 8h3M8 12h3M8 16h3M2 21h20"/></svg></span>
+            <div><h3>Weekday hours</h3><p>Listings show Monday through Friday, 8:00 AM to 5:00 PM, and closed on Saturday and Sunday.</p></div>
+          </div>
+          <div class="why-item">
+            <span class="num" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><h3>Residential and commercial work</h3><p>Public listings describe residential and commercial plumbing repairs, plus inspections and maintenance.</p></div>
+          </div>
+        </div>
+      </div>
+      <aside class="info-card">
+        <h3>Talk to a plumber</h3>
+        <p>Call to discuss your plumbing issue and schedule a visit.</p>
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:+18636837828" style="color:#fff;text-decoration:none">(863) 683-7828</a></dd></div>
+          <div><dt>Location</dt><dd>120 Frank Lloyd Wright Way<br>Lakeland, FL 33803</dd></div>
+          <div><dt>Hours</dt><dd>Mon–Fri 8:00 AM – 5:00 PM<br>Sat–Sun closed</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="tel:+18636837828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call (863) 683-7828</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-title">
+    <div class="container area-grid">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="kicker">Service Area</span>
+        <h2 id="area-title">Serving Lakeland &amp; Polk County</h2>
+        <p>Paul's Plumbing is located in Lakeland and is listed as serving Lakeland. Not sure if you're in the area? Give them a call.</p>
+        <p class="area-note">Based at 120 Frank Lloyd Wright Way, Lakeland, FL 33803.</p>
+      </div>
+      <ul class="chips" aria-label="Service area communities">
+        <li class="primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Lakeland</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Polk County</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Request a Quote or Callback</span>
+        <h2 id="quote-title">Tell us what's going on with your plumbing</h2>
+        <p>Send a quick request, or call now to reach Paul's Plumbing directly.</p>
+      </div>
+      <div class="quote-grid">
+        <div class="contact-panel">
+          <h3>Prefer to call?</h3>
+          <p>Calling is the fastest way to reach Paul's Plumbing.</p>
+          <div class="contact-row">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span><small>Phone</small><a href="tel:+18636837828">(863) 683-7828</a></span>
+          </div>
+          <div class="contact-row">
+            <span class="icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><small>Address</small><span class="val">120 Frank Lloyd Wright Way<br>Lakeland, FL 33803</span></span>
+          </div>
+          <a class="btn btn-primary btn-block" href="tel:+18636837828" style="margin-top:18px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
+        </div>
+
+        <div class="form-card">
+          <form id="quote-form" novalidate>
+            <h3>Request a quote or callback</h3>
+            <p class="form-sub">Fields marked * are required.</p>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+                <div class="error" id="name-err">Please enter your name.</div>
+              </div>
+              <div class="field">
+                <label for="phone">Phone *</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err">
+                <div class="error" id="phone-err">Please enter a 10-digit phone number.</div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Email <span class="opt">(optional)</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-err">
+                <div class="error" id="email-err">Please enter a valid email address.</div>
+              </div>
+              <div class="field">
+                <label for="service">Service needed *</label>
+                <select id="service" name="service" required aria-describedby="service-err">
+                  <option value="">Select a service</option>
+                  <option>Residential plumbing repair</option>
+                  <option>Commercial plumbing repair</option>
+                  <option>Drain &amp; sewer cleaning</option>
+                  <option>Water heater repair</option>
+                  <option>Inspection or maintenance</option>
+                  <option>Something else</option>
+                </select>
+                <div class="error" id="service-err">Please choose a service.</div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">How can we help? <span class="opt">(optional)</span></label>
+              <textarea id="message" name="message" placeholder="Briefly describe the plumbing issue"></textarea>
+            </div>
+            <div class="hp" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="btn btn-primary btn-block" type="submit">Send Request</button>
+            <p class="form-foot">This is a preview website. Requests submitted here are not delivered.</p>
+          </form>
+          <div class="confirm" id="confirm" role="status" tabindex="-1">
+            <h4>Thanks<span id="confirm-name"></span>! Your request was received.</h4>
+            <p>This is a preview website, so this request was not sent to Paul's Plumbing. To reach them directly, please call <a href="tel:+18636837828">(863) 683-7828</a>.</p>
+            <a class="btn btn-primary" href="tel:+18636837828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call (863) 683-7828</a>
+            <button class="btn btn-ghost" type="button" id="reset-form">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6.5 7 6.5 11.6a6.5 6.5 0 0 1-13 0C5.5 9.7 12 2.7 12 2.7z"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Paul's Plumbing</span><span class="brand-sub">Lakeland, FL &middot; Plumbing</span></span>
+      </a>
+      <p>Plumbing in Lakeland, FL and Polk County.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:+18636837828">(863) 683-7828</a></li>
+        <li>120 Frank Lloyd Wright Way</li>
+        <li>Lakeland, FL 33803</li>
+        <li>Mon–Fri 8:00 AM – 5:00 PM</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#area">Service Area</a></li>
+        <li><a href="#quote">Request a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="year">2026</span> Paul's Plumbing</span>
+    <span class="preview-note">Custom website preview prepared for Paul's Plumbing</span>
+  </div>
+</footer>
+
+<div class="call-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+18636837828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
+  <a class="btn btn-outline" href="#quote">Get a Quote</a>
+</div>
+
+<script>
+(function(){
+  var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
+  var form=document.getElementById('quote-form');
+  var confirmBox=document.getElementById('confirm');
+  var resetBtn=document.getElementById('reset-form');
+  if(!form) return;
+  function digits(v){return (v||'').replace(/\D/g,'');}
+  function setInvalid(el,bad){var f=el.closest('.field'); if(f) f.classList.toggle('invalid',bad); el.setAttribute('aria-invalid',bad?'true':'false');}
+  function validate(el){
+    var v=(el.value||'').trim(), ok=true;
+    if(el.id==='name') ok=v.length>=2;
+    else if(el.id==='phone'){var d=digits(v); if(d.length===11&&d.charAt(0)==='1') d=d.slice(1); ok=d.length===10;}
+    else if(el.id==='email') ok=v===''||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    else if(el.id==='service') ok=v!=='';
+    setInvalid(el,!ok); return ok;
+  }
+  var fields=['name','phone','email','service'].map(function(id){return document.getElementById(id);});
+  fields.forEach(function(el){
+    el.addEventListener('blur',function(){ if(el.value||el.required) validate(el); });
+    el.addEventListener('input',function(){ if(el.closest('.field').classList.contains('invalid')) validate(el); });
+    el.addEventListener('change',function(){ if(el.closest('.field').classList.contains('invalid')) validate(el); });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var firstBad=null;
+    fields.forEach(function(el){ if(!validate(el)&&!firstBad) firstBad=el; });
+    if(firstBad){ firstBad.focus(); return; }
+    var n=document.getElementById('name').value.trim().split(/\s+/)[0];
+    document.getElementById('confirm-name').textContent=n?', '+n:'';
+    form.classList.add('sent');
+    confirmBox.classList.add('show');
+    confirmBox.focus();
+  });
+  resetBtn.addEventListener('click',function(){
+    form.reset();
+    fields.forEach(function(el){ setInvalid(el,false); });
+    confirmBox.classList.remove('show');
+    form.classList.remove('sent');
+    document.getElementById('name').focus();
+  });
+})();
+</script>
+</body>
+</html>
